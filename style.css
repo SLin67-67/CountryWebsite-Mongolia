@@ -26,18 +26,6 @@ nav a:hover {
   text-align: center;
 }
 
-.main {
-  font-size: 20px;
-  color: blue;
-}
-
-
 .container{
   display:flex ;
 }
-
-
-#image{
-  justify-content: center;
-}
-
