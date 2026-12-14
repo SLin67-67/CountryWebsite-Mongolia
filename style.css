@@ -63,3 +63,29 @@ hr {
   margin: 1em 0;
   padding: 0;
 }
+
+footer {
+  background-color: rgb(113, 113, 211);
+  color:white;
+  text-align: center;
+  padding: 1px;
+}
+
+.main iframe{
+  flex: 1;
+}
+
+.main iframe{
+  align-items: center;
+  justify-content: center;
+}
+
+h1{
+  color:white;
+  text-align: center;
+}
+
+ol{
+  color: white;
+  text-align:center
+}
