@@ -28,6 +28,7 @@ nav a:hover {
   color: white;
   padding: 10px;
   text-align: center;
+  border: 3px solid rgb(102, 72, 72);
 }
 
 .main {
@@ -65,7 +66,7 @@ hr {
   padding: 0;
 }
 
-.box-row {
+.boxrow {
   display: flex;
   justify-content: space-between;
   gap: 16px;
@@ -78,7 +79,7 @@ hr {
   align-items: center;
   justify-content: center;
   background-color: rgb(233, 156, 156);
-  border: 3px solid rgb(0, 0, 0);
+  border: 3px solid rgb(102, 72, 72);
 }
 
 .box p {
@@ -107,7 +108,23 @@ h1{
   text-align: center;
 }
 
-ol{
+ul{
   color: white;
   text-align:center
+}
+
+li{
+  font-size: 18px;
+}
+
+#food{
+  background-color: rgb(228, 68, 68);;
+}
+
+.box img {
+  width: 487.5;
+  height: 300;
+  float: left;
+  clip-path: circle(40%);
+  shape-outside: circle(45%);
 }
