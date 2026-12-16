@@ -43,6 +43,7 @@ nav a:hover {
 .main img {
   width: 487.5;
   height: 300;
+  border: 3px solid rgb(102, 72, 72);
 }
 
 .main p {
@@ -62,6 +63,27 @@ hr {
   border-top: 3px solid rgb(102, 72, 72);
   margin: 1em 0;
   padding: 0;
+}
+
+.box-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+}
+
+.box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(233, 156, 156);
+  border: 3px solid rgb(0, 0, 0);
+}
+
+.box p {
+  color: rgb(102, 72, 72);
+  font-size: 24px;
 }
 
 footer {
