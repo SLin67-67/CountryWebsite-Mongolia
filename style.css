@@ -21,6 +21,7 @@ nav a {
 
 nav a:hover {
   border-bottom: 2px solid black;
+  background-color:rgb(199, 59, 59);
 }
 
 .banner {
@@ -114,17 +115,53 @@ ul{
 }
 
 li{
-  font-size: 18px;
+  font-size: 21px;
 }
 
-#food{
-  background-color: rgb(228, 68, 68);;
+.food{
+  background-color: rgb(169, 65, 65);
 }
 
-.box img {
-  width: 487.5;
-  height: 300;
+.food p{
+  color:white;
+  font-size:20px;
+}
+
+.food img {
   float: left;
-  clip-path: circle(40%);
-  shape-outside: circle(45%);
+  clip-path: circle(50%);
+  shape-outside: circle(100%);
 }
+
+.food{
+  border: 3px solid rgb(74, 26, 26);
+  display: flow-root;
+}
+
+.facts{
+  background-color:rgb(192, 97, 97) ;
+  border: 3px solid rgb(105, 44, 44);
+}
+
+.p{
+  background-color:rgb(169, 65, 65) ;
+  border: 3px solid rgb(102, 72, 72);
+}
+
+.tac img {
+  border: 3px solid rgb(74, 26, 26);
+  float: left;
+  shape-outside: circle(100%);
+}
+
+.tac{
+  border: 3px solid rgb(74, 26, 26);
+  display: flow-root;
+  background-color: rgb(169, 65, 65);
+}
+
+.tac p{
+  color:white;
+  font-size:20px;
+}
+
